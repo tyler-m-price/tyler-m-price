@@ -1,4 +1,4 @@
-<img src="https://imgs.search.brave.com/zUsGcAORnEVBY0mpeAxWhf6UMzRiAnhltPcJmE51cnA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJjYXZlLmNv/bS93cC93cDEzMzg4/NzUxLnBuZw" width="100%" style="border-radius: 10px" />
+<img src="https://imgs.search.brave.com/6jt__jXs6USfLEDlKkeNYapGDybdDTVb7jCIEshyI5g/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXM2LmFscGhhY29k/ZXJzLmNvbS8xMjgv/dGh1bWJiaWctMTI4/OTMwMy53ZWJw" width="100%" style="border-radius: 10px" />
 
 # About Me
 
