@@ -4,7 +4,8 @@
 
 Hi! My name is Tyler. I like to build spaceflight software systems, and am currently focused on Data downlinking for NASA funded satellites. 
 
-Flight Software Engineer @ [UGA SSRL](https://smallsat.uga.edu/)  
+Upcoming Intern @ [Equifax](https://www.equifax.com/)
+Flight Software Engineer Team Lead @ [UGA SSRL](https://smallsat.uga.edu/)  
 Prev Intern @ [PERSEUS](https://perseus.uga.edu/home)  
 Honors Computer Science 2028 @ [UGA](https://www.uga.edu/)  
 
